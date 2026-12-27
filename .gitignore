@@ -1,0 +1,12 @@
+# Only descriptions, data and code go in this repo.
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.srt
+
+# Python and notebook clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

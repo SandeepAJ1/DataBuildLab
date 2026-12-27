@@ -19,31 +19,31 @@ What you'll learn
 
 Chapters  
 00:00 Part 1: Which AWS service for SQL: RDS vs Athena vs Redshift  
-02:07 Our project: ShopLite  
-03:12 Part 2: How to get AWS now: credits, Free plan, budget  
-03:35 Free plan vs Paid plan  
-05:40 Zero spend budget  
-06:28 Part 3: S3 data lake: bucket, folders, upload  
-08:42 Part 4: Athena: first tables and queries  
-10:22 CREATE EXTERNAL TABLE (JSON)  
-12:34 First query + data scanned  
-13:17 Part 5: The SQL a data engineer writes  
-14:07 Find duplicates  
-15:47 Remove duplicates with ROW_NUMBER  
-17:16 Join + revenue by city  
-18:19 Top product per category (RANK)  
-19:19 LAG + running total  
-20:08 Data quality checks  
-21:01 Part 6: Fast and cheap: Parquet, partitions, Iceberg  
-21:48 CTAS: Parquet + partitions  
-22:47 Incremental load  
-23:16 Proof: 100x less data scanned  
-24:20 Apache Iceberg  
-25:03 MERGE (upsert)  
-26:17 Part 7: 5 Athena errors and the fixes  
-27:48 Part 8: Redshift, RDS + 7 interview questions  
-29:35 Interview questions  
-31:01 Part 9: Clean up and recap  
+02:12 Our project: ShopLite  
+03:17 Part 2: How to get AWS now: credits, Free plan, budget  
+03:40 Free plan vs Paid plan  
+05:45 Zero spend budget  
+06:33 Part 3: S3 data lake: bucket, folders, upload  
+08:47 Part 4: Athena: first tables and queries  
+10:27 CREATE EXTERNAL TABLE (JSON)  
+12:39 First query + data scanned  
+13:22 Part 5: The SQL a data engineer writes  
+14:12 Find duplicates  
+15:52 Remove duplicates with ROW_NUMBER  
+17:21 Join + revenue by city  
+18:24 Top product per category (RANK)  
+19:24 LAG + running total  
+20:12 Data quality checks  
+21:06 Part 6: Fast and cheap: Parquet, partitions, Iceberg  
+21:53 CTAS: Parquet + partitions  
+22:52 Incremental load  
+23:21 Proof: 100x less data scanned  
+24:25 Apache Iceberg  
+25:08 MERGE (upsert)  
+26:22 Part 7: 5 Athena errors and the fixes  
+27:53 Part 8: Redshift, RDS + 7 interview questions  
+29:40 Interview questions  
+31:06 Part 9: Clean up and recap  
 
 Key numbers from the project  
 - 6,368 raw rows → 5,857 clean orders (135 bad rows, 376 old versions)

@@ -2,7 +2,7 @@
 
 **LEARN • BUILD • GROW**
 
-Code and practice data for the [DataBuildLab YouTube channel](https://www.youtube.com/@DataBuildLab): Databricks, dbt and Snowflake, machine learning and data engineering.
+Code and practice data for the [DataBuildLab YouTube channel](https://www.youtube.com/@DataBuildLab): AWS, Databricks, dbt and Snowflake, machine learning and data engineering.
 
 Every video has its own folder under `projects/`. The folder's README has the video description, and its kit has the files you need to follow along.
 
@@ -10,6 +10,7 @@ Every video has its own folder under `projects/`. The folder's README has the vi
 
 | Video | Files to follow along |
 |---|---|
+| [AWS for Data Engineers: SQL on S3 + Athena](projects/aws-sql-for-data-engineers) | ShopLite data (JSON + CSV), 9 Athena SQL files with expected results |
 | [Databricks Full Course for Beginners](projects/databricks-full-course) | ShopLite data (CSV + JSON) and notebooks for every module |
 | [AI Gave the Wrong Answer (Databricks + SQL)](projects/ai-data-engineer-episode1) | Bakery duplicates SQL notebook |
 | [Machine Learning from Zero, Part 2](projects/ml-from-zero-part2) | `loans.csv`, Jupyter notebook, `requirements.txt` |

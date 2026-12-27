@@ -1,0 +1,21 @@
+product_id,product_name,category,price
+P01,Ceramic Mug,Home,399
+P02,Steel Bottle,Home,549
+P03,Desk Lamp,Home,1299
+P04,Cushion Cover,Home,299
+P05,Wireless Earbuds,Electronics,1999
+P06,Phone Stand,Electronics,349
+P07,Power Bank,Electronics,1499
+P08,USB-C Cable,Electronics,249
+P09,Bluetooth Speaker,Electronics,2499
+P10,Notebook A5,Stationery,149
+P11,Gel Pen Pack,Stationery,99
+P12,Planner 2027,Stationery,449
+P13,Sticky Notes,Stationery,79
+P14,Yoga Mat,Fitness,899
+P15,Resistance Bands,Fitness,599
+P16,Shaker Bottle,Fitness,349
+P17,Backpack,Bags,1799
+P18,Tote Bag,Bags,399
+P19,Laptop Sleeve,Bags,899
+P20,Travel Pouch,Bags,299

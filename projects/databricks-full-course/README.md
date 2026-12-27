@@ -16,7 +16,10 @@ What you'll learn
 • 13 errors every beginner hits, and how to fix them  
 • 20 interview questions + how to talk about this project  
 
-📁 Data files + notebooks: https://github.com/SandeepAJ1/DataBuildLab/tree/main/projects/databricks-full-course/course-kit  
+📁 Free data files + notebooks (GitHub): https://github.com/SandeepAJ1/DataBuildLab/tree/main/projects/databricks-full-course/course-kit  
+⭐ All DataBuildLab code: https://github.com/SandeepAJ1/DataBuildLab  
+
+The Databricks screens are recreated for teaching, and the voiceover is AI-generated from my own voice. The code and data are real: run them yourself from the GitHub kit.  
 
 CHAPTERS  
 00:00 Module 1: What Databricks is + your free workspace  
@@ -61,4 +64,4 @@ If this course helped you, subscribe and share it with one friend learning data 
 #databricks #dataengineering #deltalake #pyspark #unitycatalog  
 
 ## Follow along
-Everything you need is in [`course-kit/`](course-kit): the ShopLite data files and every notebook from the course. Start with [`course-kit/README.md`](course-kit/README.md) for setup steps and the numbers you should get.
+Everything you need is in [`course-kit/`](course-kit): the ShopLite data files and a notebook for every module. Start with [`course-kit/README.md`](course-kit/README.md) for setup steps and the numbers you should get.

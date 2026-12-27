@@ -26,6 +26,8 @@
 5. Permissions (modules 5 and 12): change `analysts` to a group or user that exists in your workspace.
 
 ## Numbers you should get
+These assume you ran the notebooks in course order. `03_delta_lake` changes the Ceramic Mug price to ₹449 (it stays after the RESTORE), and the gold numbers include that, just like in the video.
+
 | Check | Value |
 |---|---|
 | bronze_orders rows / files | 6,368 / 14 |

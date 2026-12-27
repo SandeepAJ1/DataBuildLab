@@ -10,7 +10,7 @@ Every video has its own folder under `projects/`. The folder's README has the vi
 
 | Video | Files to follow along |
 |---|---|
-| [Databricks Full Course for Beginners](projects/databricks-full-course) | ShopLite data (CSV + JSON) and all 10 course notebooks |
+| [Databricks Full Course for Beginners](projects/databricks-full-course) | ShopLite data (CSV + JSON) and notebooks for every module |
 | [AI Gave the Wrong Answer (Databricks + SQL)](projects/ai-data-engineer-episode1) | Bakery duplicates SQL notebook |
 | [Machine Learning from Zero, Part 2](projects/ml-from-zero-part2) | `loans.csv`, Jupyter notebook, `requirements.txt` |
 | [Data Engineer Roadmap 2027](projects/data-engineer-roadmap-2027) | Video description |

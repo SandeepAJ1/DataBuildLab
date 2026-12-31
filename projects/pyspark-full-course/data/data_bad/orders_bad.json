@@ -1,0 +1,6 @@
+{"order_id": "ORD-100434", "customer_id": "C0681", "product_id": "P16", "quantity": 2, "order_ts": "2026-12-01T15:52:36", "status": "placed", "payment_method": "card", "updated_at": "2026-12-01T16:37:36"}
+{"order_id": "ORD-100313", "customer_id": "C0389", "product_id": "P08", "quantity": 2, "order_ts": "2026-12-01T18:10:05", "status": "shipped", "payment_method": "upi", "updated_at": "2026-12-01T18:18:05"}
+{"order_id": "ORD-100238", "customer_id": "C0231", "product_id": "P13", "quantity": 1, "order_ts": "2026-12-01T15:35:19", "status": "placed", "payment_method": "upi", "updated_at": "2026-12-01T15:43:19"}
+{"order_id": "ORD-999999", "customer_id": "C0100", "product_id": "P05", "quantity": 1, "order_ts": "2026-12-01T10:
+{"order_id": "ORD-100346", "customer_id": "C0421", "product_id": "P01", "quantity": 1, "order_ts": "2026-12-01T18:46:20", "status": "shipped", "payment_method": "card", "updated_at": "2026-12-01T19:32:20"}
+{"order_id": "ORD-100139", "customer_id": "C0746", "product_id": "P03", "quantity": 1, "order_ts": "2026-12-01T22:21:33", "status": "delivered", "payment_method": "upi", "updated_at": "2026-12-01T23:19:33"}

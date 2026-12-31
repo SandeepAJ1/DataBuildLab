@@ -1,0 +1,5 @@
+{"cart_id": "CART-01", "customer": {"id": "C0231", "city": "Mumbai"}, "items": [{"product_id": "P05", "qty": 1}, {"product_id": "P08", "qty": 2}], "coupon": "NEWYEAR"}
+{"cart_id": "CART-02", "customer": {"id": "C0389", "city": "Pune"}, "items": [{"product_id": "P14", "qty": 1}], "coupon": null}
+{"cart_id": "CART-03", "customer": {"id": "C0421", "city": "Delhi"}, "items": [{"product_id": "P01", "qty": 2}, {"product_id": "P02", "qty": 1}, {"product_id": "P11", "qty": 3}], "coupon": null}
+{"cart_id": "CART-04", "customer": {"id": "C0746", "city": "Kochi"}, "items": [], "coupon": null}
+{"cart_id": "CART-05", "customer": {"id": "C0681", "city": "Bengaluru"}, "items": [{"product_id": "P09", "qty": 1}], "coupon": "NEWYEAR"}

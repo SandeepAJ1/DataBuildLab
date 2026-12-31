@@ -1,0 +1,6 @@
+# Python 3.11+ and Java 17, 21 or 25 are needed for PySpark 4.3
+pyspark[connect]==4.3.0
+pandas<3        # PySpark 4.3 warns that pandas 3 is not fully supported yet
+matplotlib
+jupyterlab
+pytest

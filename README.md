@@ -10,6 +10,7 @@ Every video has its own folder under `projects/`. The folder's README has the vi
 
 | Video | Files to follow along |
 |---|---|
+| [How Scam Money Moves: Fraud Detection ML Project](projects/cyber-fraud-backend) | Synthetic 4-bank sandbox (2 lakh transactions, 8 scam rings), notebook with real outputs, `fraudlab.py` (tracing, features, real-time checker), `make_data.py` |
 | [PySpark Full Course for Beginners](projects/pyspark-full-course) | ShopLite data (14 days of orders + customers, products, broken and nested files), 6 notebooks, `shoplite.py` pipeline with tests, Databricks notebook |
 | [AWS for Data Engineers: SQL on S3 + Athena](projects/aws-sql-for-data-engineers) | ShopLite data (JSON + CSV), 9 Athena SQL files with expected results |
 | [Databricks Full Course for Beginners](projects/databricks-full-course) | ShopLite data (CSV + JSON) and notebooks for every module |
